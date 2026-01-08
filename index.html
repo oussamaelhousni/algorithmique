@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cours d’Algorithmique – Complet A à Z</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .slide {
+        display: none;
+        min-height: 560px;
+        padding: 3rem 4rem;
+      }
+      .slide.active {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      pre {
+        background-color: #f4f4f5;
+        border-radius: 0.75rem;
+        padding: 1rem;
+        margin-top: 1rem;
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1rem;
+      }
+      th,
+      td {
+        border: 1px solid #cbd5e1;
+        padding: 0.5rem;
+        text-align: left;
+      }
+      th {
+        background-color: #e2e8f0;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+    <main class="max-w-6xl mx-auto">
+      <!-- INTRODUCTION -->
+      <section class="slide active">
+        <h1 class="text-4xl font-bold mb-4">Introduction à l’algorithmique</h1>
+        <p class="text-lg">
+          L’algorithmique est la base de toute l’informatique.
+        </p>
+        <p class="mt-2 text-lg">
+          Avant d’écrire du code, il faut savoir réfléchir et organiser les
+          étapes.
+        </p>
+        <ul class="list-disc pl-6 mt-3 text-lg">
+          <li>Applications mobiles</li>
+          <li>Sites web</li>
+          <li>Systèmes bancaires</li>
+          <li>Intelligence artificielle</li>
+        </ul>
+        <p class="mt-3 text-emerald-600 font-semibold">
+          Astuce : un bon algorithme est simple, clair et logique.
+        </p>
+      </section>
+
+      <!-- ORDINATEUR -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Ordinateur</h2>
+        <p class="text-lg">
+          Un ordinateur est une machine électronique qui traite automatiquement
+          l’information.
+        </p>
+
+        <table>
+          <tr>
+            <th>Composant</th>
+            <th>Rôle</th>
+          </tr>
+          <tr>
+            <td>CPU</td>
+            <td>Exécute les instructions</td>
+          </tr>
+          <tr>
+            <td>RAM</td>
+            <td>Mémoire temporaire</td>
+          </tr>
+          <tr>
+            <td>Stockage</td>
+            <td>Disque dur, SSD</td>
+          </tr>
+          <tr>
+            <td>Entrée / Sortie</td>
+            <td>Clavier, écran, souris</td>
+          </tr>
+        </table>
+
+        <p class="mt-3 text-red-600 font-semibold">
+          L’ordinateur n’improvise jamais.
+        </p>
+      </section>
+
+      <!-- PROGRAMME -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Programme</h2>
+        <p class="text-lg">
+          Un programme est un ensemble d’instructions exécutées par
+          l’ordinateur.
+        </p>
+
+        <pre><code>Écrire "Bienvenue"
+Écrire "Connexion réussie"</code></pre>
+
+        <p class="mt-3 text-lg">
+          Exemple réel : une application bancaire contient des milliers de
+          programmes.
+        </p>
+      </section>
+
+      <!-- INFORMATION -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Information</h2>
+        <p class="text-lg">
+          Une information est une donnée interprétée dans un contexte.
+        </p>
+
+        <table>
+          <tr>
+            <th>Donnée</th>
+            <th>Information</th>
+          </tr>
+          <tr>
+            <td>1200</td>
+            <td>Solde bancaire</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Compte actif</td>
+          </tr>
+          <tr>
+            <td>0</td>
+            <td>Compte bloqué</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- ALGORITHME -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Algorithme</h2>
+        <p class="text-lg">
+          Un algorithme est une suite finie et ordonnée d’instructions.
+        </p>
+
+        <pre><code>1. Insérer la carte
+2. Entrer le code
+3. Choisir le montant
+4. Retirer l’argent</code></pre>
+      </section>
+
+      <!-- STRUCTURE GENERALE -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">
+          Structure générale d’un algorithme
+        </h2>
+
+        <pre><code>Algorithme Nom
+Début
+  Instructions
+Fin</code></pre>
+      </section>
+
+      <!-- DONNEES ET TYPES -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Données et types</h2>
+
+        <table>
+          <tr>
+            <th>Type</th>
+            <th>Exemple</th>
+            <th>Utilisation réelle</th>
+          </tr>
+          <tr>
+            <td>Entier</td>
+            <td>5</td>
+            <td>Quantité</td>
+          </tr>
+          <tr>
+            <td>Réel</td>
+            <td>12.5</td>
+            <td>Prix</td>
+          </tr>
+          <tr>
+            <td>Caractère</td>
+            <td>'A'</td>
+            <td>Classe</td>
+          </tr>
+          <tr>
+            <td>Chaîne</td>
+            <td>"Ali"</td>
+            <td>Nom utilisateur</td>
+          </tr>
+          <tr>
+            <td>Booléen</td>
+            <td>vrai</td>
+            <td>Compte actif</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- VARIABLES -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Variables et constantes</h2>
+
+        <table>
+          <tr>
+            <th>Élément</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td>Variable</td>
+            <td>Valeur modifiable</td>
+          </tr>
+          <tr>
+            <td>Constante</td>
+            <td>Valeur fixe</td>
+          </tr>
+        </table>
+
+        <pre><code>age ← 20
+PI ← 3.14</code></pre>
+      </section>
+
+      <!-- AFFECTATION -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Affectation</h2>
+        <pre><code>x ← 5
+x ← x + 1</code></pre>
+        <p class="mt-3 text-emerald-600 font-semibold">
+          Le calcul se fait toujours à droite.
+        </p>
+      </section>
+
+      <!-- OPERATEURS -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Opérateurs arithmétiques</h2>
+
+        <table>
+          <tr>
+            <th>Opérateur</th>
+            <th>Signification</th>
+            <th>Exemple</th>
+          </tr>
+          <tr>
+            <td>+</td>
+            <td>Addition</td>
+            <td>a + b</td>
+          </tr>
+          <tr>
+            <td>-</td>
+            <td>Soustraction</td>
+            <td>a - b</td>
+          </tr>
+          <tr>
+            <td>*</td>
+            <td>Multiplication</td>
+            <td>a * b</td>
+          </tr>
+          <tr>
+            <td>/</td>
+            <td>Division</td>
+            <td>a / b</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- COMPARAISONS -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Opérateurs de comparaison</h2>
+
+        <table>
+          <tr>
+            <th>Opérateur</th>
+            <th>Sens</th>
+          </tr>
+          <tr>
+            <td>=</td>
+            <td>Égal</td>
+          </tr>
+          <tr>
+            <td>≠</td>
+            <td>Différent</td>
+          </tr>
+          <tr>
+            <td>&gt;</td>
+            <td>Supérieur</td>
+          </tr>
+          <tr>
+            <td>&lt;</td>
+            <td>Inférieur</td>
+          </tr>
+          <tr>
+            <td>&gt;=</td>
+            <td>Supérieur ou égal</td>
+          </tr>
+          <tr>
+            <td>&lt;=</td>
+            <td>Inférieur ou égal</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- LOGIQUE -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Opérateurs logiques</h2>
+
+        <table>
+          <tr>
+            <th>Opérateur</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td>ET</td>
+            <td>Les deux conditions sont vraies</td>
+          </tr>
+          <tr>
+            <td>OU</td>
+            <td>Au moins une est vraie</td>
+          </tr>
+          <tr>
+            <td>NON</td>
+            <td>Négation</td>
+          </tr>
+        </table>
+
+        <pre><code>(age >= 18) ET (compteActif = vrai)</code></pre>
+      </section>
+
+      <!-- TABLES DE VERITE -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Tables de vérité</h2>
+
+        <table>
+          <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>A ET B</th>
+            <th>A OU B</th>
+          </tr>
+          <tr>
+            <td>vrai</td>
+            <td>vrai</td>
+            <td>vrai</td>
+            <td>vrai</td>
+          </tr>
+          <tr>
+            <td>vrai</td>
+            <td>faux</td>
+            <td>faux</td>
+            <td>vrai</td>
+          </tr>
+          <tr>
+            <td>faux</td>
+            <td>vrai</td>
+            <td>faux</td>
+            <td>vrai</td>
+          </tr>
+          <tr>
+            <td>faux</td>
+            <td>faux</td>
+            <td>faux</td>
+            <td>faux</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- CONDITIONS -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Structure Si / Sinon / Sinon Si</h2>
+
+        <pre><code>Si condition Alors
+  Instructions
+Sinon Si autreCondition Alors
+  Instructions
+Sinon
+  Instructions
+FinSi</code></pre>
+
+        <pre><code>Si solde >= montant Alors
+  Écrire "Paiement accepté"
+Sinon
+  Écrire "Solde insuffisant"
+FinSi</code></pre>
+      </section>
+
+      <!-- SELON -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Structure Selon</h2>
+
+        <pre><code>Selon choix
+Cas 1 :
+  Écrire "Compte"
+Cas 2 :
+  Écrire "Paramètres"
+Sinon :
+  Écrire "Choix invalide"
+FinSelon</code></pre>
+      </section>
+
+      <!-- BOUCLES -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Boucles</h2>
+
+        <pre><code>Pour i de 1 à 5 Faire
+  Écrire i
+FinPour</code></pre>
+
+        <pre><code>TantQue solde > 0 Faire
+  solde ← solde - 100
+FinTantQue</code></pre>
+      </section>
+
+      <!-- ALGORITHMES COMPLETS -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Algorithmes complets</h2>
+
+        <pre><code>Lire prix
+Lire quantité
+total ← prix * quantité
+Écrire total</code></pre>
+
+        <pre><code>temp ← a
+a ← b
+b ← temp</code></pre>
+      </section>
+
+      <!-- EXERCICES -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Exercices</h2>
+        <ul class="list-disc pl-6 text-lg">
+          <li>Simuler un paiement</li>
+          <li>Calculer une facture</li>
+          <li>Vérifier un mot de passe</li>
+          <li>Afficher les nombres pairs</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- NAVIGATION -->
+    <div class="fixed bottom-6 right-6 flex gap-3">
+      <button id="prev" class="px-4 py-2 bg-slate-200 rounded-lg font-semibold">
+        ◀ Précédent
+      </button>
+      <button
+        id="next"
+        class="px-4 py-2 bg-emerald-600 text-white rounded-lg font-semibold"
+      >
+        Suivant ▶
+      </button>
+    </div>
+
+    <script>
+      const slides = document.querySelectorAll(".slide");
+      let index = 0;
+
+      function showSlide(i) {
+        slides.forEach((s) => s.classList.remove("active"));
+        slides[i].classList.add("active");
+      }
+
+      document.getElementById("next").onclick = () => {
+        if (index < slides.length - 1) {
+          index++;
+          showSlide(index);
+        }
+      };
+
+      document.getElementById("prev").onclick = () => {
+        if (index > 0) {
+          index--;
+          showSlide(index);
+        }
+      };
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") document.getElementById("next").click();
+        if (e.key === "ArrowLeft") document.getElementById("prev").click();
+      });
+    </script>
+  </body>
+</html>
