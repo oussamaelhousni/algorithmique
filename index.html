@@ -452,6 +452,116 @@ b ← temp</code></pre>
           <li>Afficher les nombres pairs</li>
         </ul>
       </section>
+      <!-- TABLEAUX -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Les tableaux</h2>
+
+        <p class="text-lg">
+          Un tableau est une structure de données qui permet de stocker
+          <strong>plusieurs valeurs du même type</strong> sous un seul nom.
+        </p>
+
+        <p class="mt-2 text-lg">
+          Chaque valeur est accessible grâce à un <strong>indice</strong>
+          (position).
+        </p>
+
+        <table>
+          <tr>
+            <th>Indice</th>
+            <th>Valeur</th>
+          </tr>
+          <tr>
+            <td>0</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>9</td>
+          </tr>
+        </table>
+
+        <p class="mt-3 text-emerald-600 font-semibold">
+          Les indices commencent généralement à 0.
+        </p>
+      </section>
+
+      <!-- DECLARATION TABLEAU -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Déclaration d’un tableau</h2>
+
+        <p class="text-lg">Exemple de déclaration :</p>
+
+        <pre><code>Tableau Notes[5] : Entier</code></pre>
+
+        <p class="mt-3 text-lg">Initialisation :</p>
+
+        <pre><code>Notes[0] ← 12
+Notes[1] ← 15
+Notes[2] ← 9
+Notes[3] ← 18
+Notes[4] ← 10</code></pre>
+      </section>
+
+      <!-- PARCOURS TABLEAU -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Parcours d’un tableau</h2>
+
+        <p class="text-lg">Pour parcourir un tableau, on utilise une boucle.</p>
+
+        <pre><code>Pour i ← 0 à 4 Faire
+  Écrire Notes[i]
+FinPour</code></pre>
+
+        <p class="mt-3 text-red-600 font-semibold">
+          On ne dépasse jamais la taille du tableau.
+        </p>
+      </section>
+
+      <!-- TABLEAU DE CHAÎNES -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">
+          Tableau de chaînes de caractères
+        </h2>
+
+        <p class="text-lg">Un tableau peut contenir du texte (chaînes).</p>
+
+        <pre><code>Tableau Noms[3] : Chaîne</code></pre>
+
+        <pre><code>Noms[0] ← "Ali"
+Noms[1] ← "Sara"
+Noms[2] ← "Omar"</code></pre>
+
+        <pre><code>Pour i ← 0 à 2 Faire
+  Écrire "Nom : ", Noms[i]
+FinPour</code></pre>
+      </section>
+
+      <!-- ALGORITHME AVEC TABLEAU -->
+      <section class="slide">
+        <h2 class="text-3xl font-bold mb-4">Algorithme avec tableau</h2>
+
+        <p class="text-lg">
+          Algorithme qui calcule la somme des éléments d’un tableau.
+        </p>
+
+        <pre><code>Algorithme SommeTableau
+Variable
+  T : Tableau[5] de Entier
+  i, somme : Entier
+Début
+  somme ← 0
+  Pour i ← 0 à 4 Faire
+    Lire T[i]
+    somme ← somme + T[i]
+  FinPour
+  Écrire "La somme est : ", somme
+Fin</code></pre>
+      </section>
     </main>
 
     <!-- NAVIGATION -->
